@@ -2,7 +2,7 @@
 
 Saru's Fashion Studio is a single-page React storefront built from a Figma design. It presents the boutique as a premium destination for bridal wear, designer blouses, lehenga stitching, ethnic wear, alterations, and consultation services.
 
-*Live Deployed Link :* https://saru-fashion-studio.netlify.app/ 
+*Live Deployed Link :* [https://saru-fashion-studio.netlify.app/ ](https://saru-fashion-individual-assignment.vercel.app/)
 
 ## Implementation Summary
 
